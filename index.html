@@ -92,6 +92,17 @@ section{padding:var(--sec) 0;position:relative}
 .sh{text-align:center;max-width:720px;margin:0 auto 64px}
 .sh h2{font-size:var(--t-h2);font-weight:700;margin-bottom:16px}
 .sh p{color:var(--muted);font-size:var(--t-lg)}
+/* About Tidehatch (30 Nov 2026): who runs Tidehatch and its official accounts, for customers and Meta's business check */
+.about-th{max-width:760px;margin:0 auto;border-radius:22px;padding:32px 28px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line)}
+.about-th p{color:var(--muted);font-size:var(--t-lg);margin-bottom:20px}
+.about-th p b{color:var(--ink);font-weight:600}
+.about-th a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
+.about-th dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 20px;margin:0;font-size:15px}
+.about-th dt{color:var(--dim)}
+.about-th dd{margin:0;color:var(--ink);overflow-wrap:anywhere}
+@media (max-width:560px){.about-th{padding:24px 18px}.about-th dl{grid-template-columns:1fr;gap:2px}.about-th dd{margin-bottom:10px}}
+footer .owner{flex-basis:100%;margin:0;color:var(--dim);font-size:13px}
+footer .owner a{text-decoration:underline;text-underline-offset:2px}
 
 /* how it works */
 .how{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
@@ -603,7 +614,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 <nav class="top" aria-label="Main">
  <div class="wrap">
   <a class="brand" href="#top"><img src="logo.svg" alt="">Tidehatch</a>
-  <div class="navlinks"><a href="#demo">See the app</a><a href="#proof">Proof</a><a href="#how">How it works</a><a href="#mcp">Connect your AI</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+  <div class="navlinks"><a href="#demo">See the app</a><a href="#proof">Proof</a><a href="#how">How it works</a><a href="#mcp">Connect your AI</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#about">About</a></div>
   <a class="btn sm" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-nav">Try it free</a>
  </div>
 </nav>
@@ -778,6 +789,24 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
  </div>
 </section>
 
+<section id="about" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><span class="eyebrow">About</span><h2>Who makes Tidehatch</h2></div>
+  <div class="about-th rv">
+   <p>Tidehatch helps creators, founders and content teams find the short-form videos that are working in their niche, see why they worked and turn them into original scripts in their own voice.</p>
+   <p><b>Tidehatch is a software product developed and operated by <a href="https://mjcreativellc.com/">MJ Creative LLC</a>, a Wyoming-registered limited liability company founded by Marko Josipovic.</b></p>
+   <dl>
+    <dt>Official website</dt><dd><a href="https://tidehatch.com/">tidehatch.com</a></dd>
+    <dt>Official Instagram</dt><dd><a href="https://www.instagram.com/tidehatch.app/" target="_blank" rel="noopener">@tidehatch.app</a></dd>
+    <dt>Official YouTube</dt><dd><a href="https://www.youtube.com/@tidehatch" target="_blank" rel="noopener">@tidehatch</a></dd>
+    <dt>Legal operator</dt><dd><a href="https://mjcreativellc.com/">MJ Creative LLC</a></dd>
+    <dt>Founder</dt><dd>Marko Josipovic</dd>
+    <dt>Contact</dt><dd><a href="mailto:contact@mjcreativellc.com">contact@mjcreativellc.com</a></dd>
+   </dl>
+  </div>
+ </div>
+</section>
+
 <section id="faq" style="padding-top:0">
  <div class="wrap">
   <div class="sh rv"><span class="eyebrow">FAQ</span><h2>Questions, answered</h2></div>
@@ -809,6 +838,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   <a class="brand" href="#top" style="font-size:17px"><img src="logo.svg" alt="" style="width:24px;height:24px">Tidehatch</a>
   <span class="links"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/refunds.html">Refunds</a><a href="mailto:contact@mjcreativellc.com">Contact</a></span>
   <span>© 2026 MJ Creative LLC · <a href="https://mjcreativellc.com">mjcreativellc.com</a></span>
+  <p class="owner">Tidehatch is a software product developed and operated by <a href="https://mjcreativellc.com/">MJ Creative LLC</a>, a Wyoming-registered limited liability company. Official Instagram: <a href="https://www.instagram.com/tidehatch.app/" target="_blank" rel="noopener">@tidehatch.app</a> · YouTube: <a href="https://www.youtube.com/@tidehatch" target="_blank" rel="noopener">@tidehatch</a></p>
  </div>
 </footer>
 <script>
