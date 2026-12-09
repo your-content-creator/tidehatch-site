@@ -577,6 +577,59 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 
 .scard .hl,.scard .out span{text-wrap:balance}
 
+.free-row{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1160px;margin:0 auto 18px;padding:16px 22px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.02);font-size:var(--t-sm);color:var(--muted)}
+.free-row b{color:var(--ink);font-size:var(--t-md);margin-right:6px}
+.free-row .btn{flex:none}
+.pr .sub .yr{display:block;margin-top:4px;color:var(--dim)}
+@media(max-width:1100px){.free-row{max-width:760px}}
+@media(max-width:640px){.free-row{flex-direction:column;align-items:stretch;text-align:center;max-width:460px}}
+/* persona section (9 Dec 2026) */
+.ps-setup{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;max-width:1000px;margin:0 auto 56px}
+.ps-way{border-radius:20px;padding:24px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.ps-way.on{border-color:rgba(255,59,47,.6);box-shadow:0 0 0 1px rgba(255,59,47,.3) inset,0 30px 80px -30px rgba(255,59,47,.45);background:linear-gradient(180deg,#1d1515,var(--card))}
+.ps-n{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.ps-way h3{font-size:var(--t-h3)}
+.ps-way p{color:#d6d6d9;font-size:var(--t-md);text-wrap:pretty}
+.ps-tag{margin-top:auto;font-size:13px;color:var(--dim)}
+.ps-demo{max-width:1080px;margin:0 auto}
+.ps-src{text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:22px}
+.ps-lbl{font:600 11px/1.4 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.ps-vid{display:flex;align-items:center;gap:12px;background:#1d1d23;border:1px solid var(--line2);border-radius:18px;padding:12px 18px;max-width:100%}
+.ps-vid .ptile{flex:none;width:30px;height:30px;border-radius:9px}
+.ps-vid .ptile .pi{width:15px;height:15px}
+.ps-hook{font-family:"Space Grotesk";font-size:clamp(16px,2vw,22px);font-weight:600;text-align:left;text-wrap:balance}
+.ps-vid b{flex:none;color:var(--green);font-family:"Space Grotesk";font-size:18px}
+.ps-meta{color:var(--muted);font-size:var(--t-sm);max-width:60ch;text-wrap:balance;margin-bottom:22px}
+.ps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ps-card{border-radius:20px;padding:22px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);display:flex;flex-direction:column;gap:14px;min-width:0}
+.ps-card header{display:flex;gap:12px;align-items:center}
+.ps-card header h3{font-size:var(--t-lg)}
+.ps-card header p{font-size:13px;color:var(--dim)}
+.ps-av{--h:150;flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;background:linear-gradient(140deg,hsl(var(--h) 70% 50%),hsl(calc(var(--h) + 40) 60% 32%))}
+.ps-traits{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;font-size:13px;padding:12px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+.ps-traits dt{color:var(--red);font-weight:600}
+.ps-traits dd{color:#d6d6d9}
+.ps-lines{list-style:none;counter-reset:l;display:grid;gap:8px;font-size:var(--t-md);color:var(--ink)}
+.ps-lines[start="5"]{counter-reset:l 4}
+.ps-lines li{counter-increment:l;display:grid;grid-template-columns:20px 1fr;gap:6px;text-wrap:pretty}
+.ps-lines li:before{content:counter(l);color:var(--dim);font-size:12px;padding-top:3px}
+.ps-lines li.h{font-weight:600}
+.ps-more summary{cursor:pointer;list-style:none;font-size:var(--t-sm);font-weight:600;color:var(--red);padding:4px 0}
+.ps-more summary::-webkit-details-marker{display:none}
+.ps-more summary:after{content:" +"}
+.ps-more[open] summary:after{content:" \2212"}
+.ps-more[open] summary{margin-bottom:8px}
+.ps-why{margin-top:auto;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;text-wrap:pretty}
+.ps-why b{color:var(--ink)}
+.ps-note{margin:18px auto 0;max-width:720px;text-align:center;font-size:13px;color:var(--dim);text-wrap:balance}
+.ps-edge{max-width:1000px;margin:56px auto 0;border-radius:20px;padding:28px;border:1px solid var(--line2);background:#101014}
+.ps-edge h3{font-size:var(--t-h3);margin-bottom:18px;text-align:center}
+.ps-edge ul{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ps-edge li{font-size:var(--t-sm);color:var(--muted);display:flex;flex-direction:column;gap:6px}
+.ps-edge li b{color:var(--ink);font-size:var(--t-md)}
+#persona .proofcta{margin-top:40px}
+@media(max-width:900px){.ps-setup,.ps-grid,.ps-edge ul{grid-template-columns:1fr}.ps-setup{max-width:560px}.ps-grid{max-width:560px;margin:0 auto}}
+@media(max-width:640px){.ps-edge{padding:20px}.ps-vid{padding:10px 14px}}
 </style>
 </head>
 <body>
@@ -614,7 +667,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 <nav class="top" aria-label="Main">
  <div class="wrap">
   <a class="brand" href="#top"><img src="logo.svg" alt="">Tidehatch</a>
-  <div class="navlinks"><a href="#demo">See the app</a><a href="#proof">Proof</a><a href="#how">How it works</a><a href="#mcp">Connect your AI</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#about">About</a></div>
+  <div class="navlinks"><a href="#demo">See the app</a><a href="#proof">Proof</a><a href="#how">How it works</a><a href="#persona">Persona</a><a href="#mcp">Connect your AI</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#about">About</a></div>
   <a class="btn sm" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-nav">Try it free</a>
  </div>
 </nav>
@@ -624,7 +677,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   <!-- v5.3 (24 Nov 2026, MJ): "proven ideas" in the headline (outlier explained further down); the proof line says a real outlier stands behind each script. -->
   <h1>Make viral <span style="white-space:nowrap">short-form</span> videos from <span class="grad">proven ideas.</span></h1>
   <!-- v5.5 (24 Nov 2026, MJ option A): "Hey" lead with the platform logos inline (glow on hover and focus, open the platform in a new tab); CTA "Find my next viral idea". Round 3 (24 Nov 2026, MJ): Facebook added after TikTok; screen readers hear "YouTube, Instagram, TikTok and Facebook links". -->
-  <p class="lead"><b>Hey, paste your <span class="plogos"><a class="plogo yt" data-goatcounter-click="v5-logo-youtube" href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 -2 28.57 24" aria-hidden="true" focusable="false"><path fill="#FF0000" d="M27.97 3.12C27.64 1.89 26.68.93 25.45.6 23.22 0 14.29 0 14.29 0S5.35 0 3.12.6C1.89.93.93 1.89.6 3.12 0 5.35 0 10 0 10s0 4.65.6 6.88c.33 1.23 1.29 2.19 2.52 2.52C5.35 20 14.29 20 14.29 20s8.93 0 11.16-.6c1.23-.33 2.19-1.29 2.52-2.52.6-2.23.6-6.88.6-6.88s0-4.65-.6-6.88z"/><path fill="#fff" d="M11.43 14.29 18.85 10l-7.42-4.29z"/></svg></a><span class="vh">,</span> <a class="plogo ig" data-goatcounter-click="v5-logo-instagram" href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><radialGradient id="plogo-ig-g" cx="7.9" cy="23.6" r="26" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285aeb"/></radialGradient></defs><path fill="url(#plogo-ig-g)" d="M7.5 1.8h9a5.7 5.7 0 0 1 5.7 5.7v9a5.7 5.7 0 0 1-5.7 5.7h-9a5.7 5.7 0 0 1-5.7-5.7v-9a5.7 5.7 0 0 1 5.7-5.7zm0 2a3.7 3.7 0 0 0-3.7 3.7v9a3.7 3.7 0 0 0 3.7 3.7h9a3.7 3.7 0 0 0 3.7-3.7v-9a3.7 3.7 0 0 0-3.7-3.7zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 2a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.6-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg></a><span class="vh">,</span> <a class="plogo tt" data-goatcounter-click="v5-logo-tiktok" href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="-1.5 -1.5 27 27" aria-hidden="true" focusable="false"><use href="#p-tt" width="24" height="24" fill="#25F4EE" transform="translate(-.8 -.8)"/><use href="#p-tt" width="24" height="24" fill="#FE2C55" transform="translate(.8 .8)"/><use href="#p-tt" width="24" height="24" fill="#fff"/></svg></a><span class="vh"> and</span> <a class="plogo fb" data-goatcounter-click="v5-logo-facebook" href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12.07" r="11.4" fill="#fff"/><use href="#p-fb" width="24" height="24" fill="#0866FF"/></svg></a></span> links. That&rsquo;s 3&nbsp;seconds of your time.</b> Tidehatch learns what works for you, finds the outlier videos in your niche right now and shows you <b>exactly why they won</b>. Then it turns the best one into <b>two scripts in your own&nbsp;voice</b>.</p>
+  <p class="lead"><b>Hey, paste your <span class="plogos"><a class="plogo yt" data-goatcounter-click="v5-logo-youtube" href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 -2 28.57 24" aria-hidden="true" focusable="false"><path fill="#FF0000" d="M27.97 3.12C27.64 1.89 26.68.93 25.45.6 23.22 0 14.29 0 14.29 0S5.35 0 3.12.6C1.89.93.93 1.89.6 3.12 0 5.35 0 10 0 10s0 4.65.6 6.88c.33 1.23 1.29 2.19 2.52 2.52C5.35 20 14.29 20 14.29 20s8.93 0 11.16-.6c1.23-.33 2.19-1.29 2.52-2.52.6-2.23.6-6.88.6-6.88s0-4.65-.6-6.88z"/><path fill="#fff" d="M11.43 14.29 18.85 10l-7.42-4.29z"/></svg></a><span class="vh">,</span> <a class="plogo ig" data-goatcounter-click="v5-logo-instagram" href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><radialGradient id="plogo-ig-g" cx="7.9" cy="23.6" r="26" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285aeb"/></radialGradient></defs><path fill="url(#plogo-ig-g)" d="M7.5 1.8h9a5.7 5.7 0 0 1 5.7 5.7v9a5.7 5.7 0 0 1-5.7 5.7h-9a5.7 5.7 0 0 1-5.7-5.7v-9a5.7 5.7 0 0 1 5.7-5.7zm0 2a3.7 3.7 0 0 0-3.7 3.7v9a3.7 3.7 0 0 0 3.7 3.7h9a3.7 3.7 0 0 0 3.7-3.7v-9a3.7 3.7 0 0 0-3.7-3.7zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 2a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.6-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg></a><span class="vh">,</span> <a class="plogo tt" data-goatcounter-click="v5-logo-tiktok" href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="-1.5 -1.5 27 27" aria-hidden="true" focusable="false"><use href="#p-tt" width="24" height="24" fill="#25F4EE" transform="translate(-.8 -.8)"/><use href="#p-tt" width="24" height="24" fill="#FE2C55" transform="translate(.8 .8)"/><use href="#p-tt" width="24" height="24" fill="#fff"/></svg></a><span class="vh"> and</span> <a class="plogo fb" data-goatcounter-click="v5-logo-facebook" href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12.07" r="11.4" fill="#fff"/><use href="#p-fb" width="24" height="24" fill="#0866FF"/></svg></a></span> links. That&rsquo;s 3&nbsp;seconds of your time.</b> Tidehatch uses your own winners and rewrites, finds the outlier videos in your niche right now and shows you <b>exactly why they won</b>. Then it turns the best one into <b>two scripts in your own&nbsp;voice</b>.</p>
   <a class="btn big" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-hero">Find my next viral idea</a>
   <p class="risk"><b>No card.</b> Try it on your own niche first. Nothing to cancel.</p>
   <p class="lawline">By signing up you agree to the <a href="/terms.html">Terms</a> and <a href="/privacy.html">Privacy Policy</a>.</p>
@@ -690,7 +743,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
     <span class="eyebrow">How it works</span>
     <h2>From blank page to filmed in four steps.</h2>
     <div class="steps" role="tablist" aria-label="How it works">
-     <button class="step on" role="tab" aria-selected="true" aria-controls="sc0" id="st0"><span class="k">Step 1</span><h3>Pick who to watch</h3><p>Add the creators in your niche to your Watchlist. Tidehatch pulls each one's newest videos the moment you add them, then every morning with the Daily Watchlist feed: 1 creator a day on Free, 5 on Creator, 10 on Founder, 20 on Team.</p><div class="prog"><i></i></div></button>
+     <button class="step on" role="tab" aria-selected="true" aria-controls="sc0" id="st0"><span class="k">Step 1</span><h3>Pick who to watch</h3><p>Add the creators in your niche to your Watchlist. Tidehatch pulls each one's newest videos the moment you add them, then every morning with the Daily Watchlist feed: 1 creator a day on Free, 5 on Creator, 10 on Pro, 20 on Team.</p><div class="prog"><i></i></div></button>
      <button class="step" role="tab" aria-selected="false" aria-controls="sc1" id="st1"><span class="k">Step 2</span><h3>Spot the outliers</h3><p>Search ranks each video by how far it beat its creator's normal views. Filter for 2x, 5x or 10x. Or search a topic across all creators.</p><div class="prog"><i></i></div></button>
      <button class="step" role="tab" aria-selected="false" aria-controls="sc2" id="st2"><span class="k">Step 3</span><h3>See why it won</h3><p>Hook, format, CTA and a mute test, in plain words. A 4-gate check tells you if the idea fits your audience. Then a research brief finds the source.</p><div class="prog"><i></i></div></button>
      <button class="step" role="tab" aria-selected="false" aria-controls="sc3" id="st3"><span class="k">Step 4</span><h3>Get two scripts</h3><p>Pick 2 of 6 graded hooks. Get Script A and Script B on the same idea, each checked by a second reviewer. Revisions are free.</p><div class="prog"><i></i></div></button>
@@ -725,12 +778,68 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   </div>
  </div>
 </section>
+<!-- Persona section (9 Dec 2026, MJ approved "2d"): fast setup. Only claims what the app does today: links and PDFs (persona build), your AI fills it through MCP (build_persona, update_persona), rewrites become anchors the Script Check scores against, own winners feed the strategy. No voice notes (not in the app). -->
+<section id="persona">
+ <div class="wrap">
+  <div class="sh rv">
+   <span class="eyebrow">Your persona</span>
+   <h2>Your AI already knows you. <span class="red">Now Tidehatch can too.</span></h2>
+   <p>The fastest setup in the app. Connect Claude or ChatGPT, or paste your links, and Tidehatch builds your persona for you: who you are, who you talk to, what you talk about and how you sound. No long forms. Every script starts from it.</p>
+  </div>
+  <div class="ps-setup rv">
+   <div class="ps-way on"><span class="ps-n">Fastest</span><h3>Connect your AI</h3><p>Already use Claude or ChatGPT? Connect it and say &ldquo;Fill my Tidehatch persona.&rdquo; It writes in what it already knows about you.</p><span class="ps-tag">Pro, Team and Studio</span></div>
+   <div class="ps-way"><span class="ps-n">Or</span><h3>Paste your links and PDFs</h3><p>Your website, your channels, your offer or free guide as a PDF. Tidehatch reads them and fills in your persona with one click.</p><span class="ps-tag">Every plan, Free included</span></div>
+   <div class="ps-way"><span class="ps-n">Then</span><h3>Change anything</h3><p>Every field stays yours. Fix a word, add a topic, cut a phrase you never say. The next script follows it.</p><span class="ps-tag">Editing is free</span></div>
+  </div>
+  <div class="ps-demo rv">
+   <div class="ps-src">
+    <span class="ps-lbl">One real outlier</span>
+    <div class="ps-vid"><span class="ptile xs ig"><svg class="pi" aria-hidden="true"><use href="#p-ig"/></svg></span><span class="ps-hook">&ldquo;10,000 followers in less than 24 hours&rdquo;</span><b>19.4x</b></div>
+    <p class="ps-meta">@thissocialcottage on Instagram &middot; 40,205 views, 19.4x that creator&rsquo;s normal &middot; the pattern: a big result, a short time, then the one thing behind it.</p>
+    <span class="ps-lbl">Three sample creators, three different scripts</span>
+   </div>
+   <div class="ps-grid">
+    <article class="ps-card">
+     <header><span class="ps-av" style="--h:150">M</span><div><h3>Maya</h3><p>Sample creator &middot; physio for desk workers</p></div></header>
+     <dl class="ps-traits"><dt>Talks to</dt><dd>Office workers, 30 to 50, with stiff backs</dd><dt>Talks about</dt><dd>Desk pain, two-minute moves</dd><dt>Sounds</dt><dd>Calm, plain, no gym slang</dd></dl>
+     <ol class="ps-lines"><li class="h">Your back can feel different in 24 hours. Not 24 weeks.</li><li>Most desk pain isn&rsquo;t your posture. It&rsquo;s sitting still too long.</li><li>Every 45 minutes, stand up and reach both arms high.</li><li>Lean slowly left, then right. Ten seconds a side.</li></ol>
+     <details class="ps-more"><summary>Read full script</summary><ol class="ps-lines" start="5"><li>Do it four times tomorrow.</li><li>Then notice how your lower back feels at 5pm.</li><li>Follow for one desk move a day.</li></ol></details>
+     <p class="ps-why"><b>Shaped by:</b> her audience (desk workers), her topic (small daily moves) and her calm voice. The 24 hours became a body, not a follower count.</p>
+    </article>
+    <article class="ps-card">
+     <header><span class="ps-av" style="--h:210">D</span><div><h3>Dev</h3><p>Sample creator &middot; bookkeeper for freelancers</p></div></header>
+     <dl class="ps-traits"><dt>Talks to</dt><dd>Freelancers who dread tax season</dd><dt>Talks about</dt><dd>Taxes, invoices, cash flow</dd><dt>Sounds</dt><dd>Dry, numbers first, a bit funny</dd></dl>
+     <ol class="ps-lines"><li class="h">I sorted a freelancer&rsquo;s whole tax year in under 24 hours.</li><li>The slow part wasn&rsquo;t the math. It was finding the receipts.</li><li>Three inboxes, two apps and one shoebox.</li><li>So here&rsquo;s the rule: one folder, every receipt, the day you pay.</li></ol>
+     <details class="ps-more"><summary>Read full script</summary><ol class="ps-lines" start="5"><li>It takes ten seconds.</li><li>It saves you a whole weekend in April.</li><li>Comment FOLDER and I&rsquo;ll send you my setup.</li></ol></details>
+     <p class="ps-why"><b>Shaped by:</b> his offer (a free folder setup as the CTA), his audience&rsquo;s pain (tax season) and his dry voice.</p>
+    </article>
+    <article class="ps-card">
+     <header><span class="ps-av" style="--h:30">L</span><div><h3>Lena</h3><p>Sample creator &middot; owns a small bakery</p></div></header>
+     <dl class="ps-traits"><dt>Talks to</dt><dd>Locals and other small shop owners</dd><dt>Talks about</dt><dd>Behind the scenes, small-business lessons</dd><dt>Sounds</dt><dd>Warm, story first, short sentences</dd></dl>
+     <ol class="ps-lines"><li class="h">We sold out in under 24 hours. And it wasn&rsquo;t the bread.</li><li>Monday I posted the 4am bake. Flour everywhere, no music.</li><li>Tuesday there was a line out the door.</li><li>They didn&rsquo;t come for the sourdough. They came because they&rsquo;d watched it being made.</li></ol>
+     <details class="ps-more"><summary>Read full script</summary><ol class="ps-lines" start="5"><li>If you run a small shop, film the boring part.</li><li>That&rsquo;s the part people trust.</li><li>Follow for what works on a small budget.</li></ol></details>
+     <p class="ps-why"><b>Shaped by:</b> her story-first voice, her two audiences (customers and owners) and her topic (behind the scenes).</p>
+    </article>
+   </div>
+   <p class="ps-note">The outlier is a real public Instagram Reel from the Watchlist in our own workspace, numbers as of 9 Dec 2026. That creator doesn&rsquo;t use or endorse Tidehatch. Maya, Dev and Lena are sample creators made up for this demo, and their scripts are examples.</p>
+  </div>
+  <div class="ps-edge rv">
+   <h3>Why the scripts sound like you, and keep getting closer</h3>
+   <ul>
+    <li><b>It reads your own material.</b>Your website, your channels and your PDFs: your offer, your free guide, your brand doc.</li>
+    <li><b>Your AI fills it in.</b>Connect Claude or ChatGPT through MCP and it writes what it already knows about you straight into your persona.</li>
+    <li><b>It uses your own winners and rewrites.</b>Rewrite a script your way and Tidehatch checks the next ones against it. Your posts that beat your normal shape your strategy.</li>
+   </ul>
+  </div>
+  <div class="proofcta rv"><p>Set up your persona, then get your first two scripts.</p><a class="btn big" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-persona">Build my persona</a></div>
+ </div>
+</section>
 <section id="mcp">
  <div class="wrap">
   <div class="sh rv">
    <span class="eyebrow">Connect Claude, ChatGPT or any MCP assistant</span>
    <h2>Ask Tidehatch which video to make next. <span class="red">In the app, or from your own AI.</span></h2>
-   <p>On Founder and Team, paste one link into Claude, ChatGPT or any other AI assistant that supports MCP, then sign in. MCP is an open standard that lets an AI assistant use another app. Your AI then asks Tidehatch the same questions as the Ask Tidehatch button in the app, reads your outliers, persona and scripts, and runs steps for&nbsp;you.</p>
+   <p>On Pro, Team and Studio, paste one link into Claude, ChatGPT or any other AI assistant that supports MCP, then sign in. MCP is an open standard that lets an AI assistant use another app. Your AI then asks Tidehatch the same questions as the Ask Tidehatch button in the app, reads your outliers, persona and scripts, and runs steps for&nbsp;you.</p>
   </div>
   <!-- round 3 (24 Nov 2026, MJ): logos of assistants whose own docs show a remote MCP connection today. No partnership implied. -->
   <div class="mcp-with rv"><p class="lbl">Works with the AI you already use</p><ul><li><svg class="ai" role="img" aria-label="Claude logo"><use href="#ai-claude"/></svg><span aria-hidden="true">Claude</span></li><li><svg class="ai" role="img" aria-label="ChatGPT logo"><use href="#ai-chatgpt"/></svg><span aria-hidden="true">ChatGPT</span></li><li><svg class="ai" role="img" aria-label="Codex logo"><use href="#ai-codex"/></svg><span aria-hidden="true">Codex</span></li><li><svg class="ai" role="img" aria-label="Grok logo"><use href="#ai-grok"/></svg><span aria-hidden="true">Grok</span></li><li><svg class="ai" role="img" aria-label="Hermes Agent logo"><use href="#ai-hermes"/></svg><span aria-hidden="true">Hermes Agent</span></li><li class="any">Any MCP assistant</li></ul><p class="tm">Names and logos belong to their owners.</p></div>
@@ -755,7 +864,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
    <p class="alt">Your app can't open a sign-in window? In Tidehatch, open AI assistant and make a connection link instead.</p>
   </div>
   <p class="vh" aria-live="polite" data-mcp-live></p>
-  <p class="pnote">Included on Founder and Team. Live now.</p>
+  <p class="pnote">Included on Pro, Team and Studio. Live now.</p>
  </div>
 </section>
 <section id="pricing">
@@ -765,25 +874,27 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
    <h2>Try it free. Pay when it earns its place.</h2>
    <p>Free needs no card. Cancel a paid plan any time in Settings with Manage or cancel plan. It stops at the end of the month you paid for.</p>
   </div>
+  <div class="free-row rv"><div><b>Free</b> <span>50 credits once, no card. Every step on your own niche, about 3 finished scripts.</span></div><a class="btn ghost sm" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-free">Try Tidehatch free</a></div>
   <div class="prices four">
-   <div class="pr rv"><h3>Free</h3><p class="for">Every step, on your own niche.</p>
-    <div class="price">$0</div><div class="sub">50 credits once, no card</div>
-    <ul><li>About 3 finished scripts</li><li>Search, Ideas, Scripts, Hook library</li><li>Watchlist of 3 creators, 1 checked each morning</li></ul>
-    <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-free">Try Tidehatch</a></div>
    <div class="pr pop rv"><h3>Creator</h3><p class="for">For one creator, one brand.</p>
-    <div class="price">$29<small>a month</small></div><div class="sub">150 credits a month</div>
-    <ul><li>Unused credits roll over one month</li><li>Daily Watchlist feed: 5 creators each morning, in turn</li><li>Watchlist of up to 20 creators</li><li>Free script revisions, 30 a day</li></ul>
+    <div class="price">$29<small>a month</small></div><div class="sub">150 credits a month<span class="yr">or $290 a year, 2 months free</span></div>
+    <ul><li>Unused credits roll over one month</li><li>Daily Watchlist feed: 5 creators each morning, in turn</li><li>Watchlist of up to 20 creators</li><li>Free script revisions, 10 a day</li></ul>
     <a class="btn" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-creator">Get started</a></div>
-   <div class="pr rv"><h3>Founder</h3><p class="for">For more than one brand.</p>
-    <div class="price">$59<small>a month</small></div><div class="sub">400 credits a month</div>
-    <ul><li>Everything in Creator</li><li>Up to 5 workspaces</li><li>Daily Watchlist feed: 10 creators each morning</li><li>Watchlist of up to 50 creators</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
-    <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-founder">Get started</a></div>
+   <div class="pr rv"><h3>Pro</h3><p class="for">For more than one brand.</p>
+    <div class="price">$69<small>a month</small></div><div class="sub">400 credits a month<span class="yr">or $690 a year, 2 months free</span></div>
+    <ul><li>Everything in Creator</li><li>Up to 5 workspaces</li><li>Daily Watchlist feed: 10 creators each morning</li><li>Watchlist of up to 50 creators</li><li>Free script revisions, 20 a day</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
+    <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-pro">Get started</a></div>
    <div class="pr rv"><h3>Team</h3><p class="for">For you and up to 4 editors.</p>
-    <div class="price">$149<small>a month</small></div><div class="sub">1,000 credits a month, one shared pool</div>
-    <ul><li>Everything in Founder</li><li>Up to 15 workspaces</li><li>5 seats: you plus 4 editors</li><li>Daily Watchlist feed: 20 creators each morning</li><li>Watchlist of up to 60 creators</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
+    <div class="price">$179<small>a month</small></div><div class="sub">1,000 credits a month, one shared pool<span class="yr">or $1,790 a year, 2 months free</span></div>
+    <ul><li>Everything in Pro</li><li>Up to 15 workspaces</li><li>5 seats: you plus 4 editors</li><li>Daily Watchlist feed: 20 creators each morning</li><li>Watchlist of up to 60 creators</li><li>Free script revisions, 30 a day</li></ul>
     <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-team">Get started</a></div>
+   <div class="pr rv"><h3>Studio</h3><p class="for">For studios and agencies with many clients.</p>
+    <div class="price">$349<small>a month</small></div><div class="sub">2,500 credits a month<span class="yr">or $3,490 a year, 2 months free</span></div>
+    <ul><li>Everything in Team</li><li>2.5x the credits of Team</li><li>Free script revisions, 30 a day</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
+    <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-studio">Get started</a></div>
   </div>
-  <p class="pnote">Need more? Add 50 credits for $12 any time. They never expire.</p>
+  <p class="pnote">Need more? Add 50 credits for $12, or 200 credits for $39, any time. They never expire.</p>
+  <p class="pnote small">Pay yearly and get 2 months free. Free script revisions each day: 10 on Creator, 20 on Pro, 30 on Team and Studio. After that, a revision is 1 credit.</p>
   <p class="pnote small">Prices are in US dollars, plus VAT or sales tax where it applies.</p>
   <p class="pnote small">A credit pays for one step: qualify 1, watch a video 2, Script A 3, research brief 10. Credits are only taken when a step works. Coming-soon items are planned, not promised.</p>
  </div>
@@ -815,7 +926,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
    <details><summary>Which platforms does it work for?</summary><p>YouTube Shorts, Instagram Reels, TikTok and Facebook Reels. Tidehatch reads the videos on all four, finds the outliers and writes scripts you can film for any of them. Topic search runs on YouTube, Instagram and TikTok. Tidehatch doesn&rsquo;t post or schedule for you.</p></details>
    <details><summary>Can Tidehatch promise views?</summary><p>No. The screenshots on this page are one client&rsquo;s best results. Most videos get far less. Tidehatch shows you what already won in your niche, so you start from proof instead of a guess.</p></details>
    <details><summary>Do I need to connect my accounts?</summary><p>No. Paste your public profile links and Tidehatch reads your videos. Nothing to log in to, nothing to connect.</p></details>
-   <details><summary>Can I use Tidehatch from Claude, ChatGPT or another AI (MCP)?</summary><p>Yes, on Founder and Team. Tidehatch works with any AI assistant that supports MCP, the open standard that lets an assistant use another app. Paste https://app.tidehatch.com/mcp into Claude, ChatGPT, Codex, Cursor, Grok, Hermes Agent or any other MCP assistant, sign in and pick the workspace. It reads your outliers, your persona and your scripts, and can run steps for you, from finding creators to writing Script A. Steps use the same credits as the app.</p></details>
+   <details><summary>Can I use Tidehatch from Claude, ChatGPT or another AI (MCP)?</summary><p>Yes, on Pro, Team and Studio. Tidehatch works with any AI assistant that supports MCP, the open standard that lets an assistant use another app. Paste https://app.tidehatch.com/mcp into Claude, ChatGPT, Codex, Cursor, Grok, Hermes Agent or any other MCP assistant, sign in and pick the workspace. It reads your outliers, your persona and your scripts, and can run steps for you, from finding creators to writing Script A. Steps use the same credits as the app.</p></details>
    <details><summary>Will the scripts sound like me?</summary><p>Tidehatch writes your persona from your own videos and links, and you can change anything in it. Scripts follow it. Each idea gets Script A and Script B, so you can test which one your audience likes.</p></details>
    <details><summary>Do I need a card to try it?</summary><p>No. Free needs only your email. When the 50 free credits run out, nothing is charged. You pick a paid plan only if you want one.</p></details>
    <details><summary>What is a credit?</summary><p>One credit pays for one step, like qualifying an idea. Bigger steps cost more: a script is 3, a research brief is 10. Editing by hand is free, and a step that fails costs nothing.</p></details>
@@ -1090,7 +1201,7 @@ const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
       S.watch.map(w=>'<tr><td><span class="row" style="flex-wrap:nowrap">'+ico('yt')+esc(w.h)+'</span></td><td>'+w.w+'</td><td>'+w.m+'</td><td>'+(w.b&&w.b!=='-'?'<span class="chip acc">'+w.b+'</span>':'-')+'</td><td class="muted">'+w.n+'</td></tr>').join('')+'</tbody></table></div>';
   R.settings=()=>'<div><h1>Settings</h1><p class="sub">Your plan, your credits, and the About you form your scripts follow.</p></div>'+
     '<div class="card"><div class="row sb"><h2>Credits</h2><span class="chip">Free</span></div><div class="stats" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="stat"><div class="k">Left</div><div class="v">42 of 50</div><div class="bar2"><i style="width:84%"></i></div></div><div class="stat"><div class="k">Used today</div><div class="v">8 of 25</div></div><div class="stat"><div class="k">Scripts written</div><div class="v">3</div></div></div></div>'+
-    '<div class="card"><h2>Plans</h2><div class="plans p4"><div class="plan cur"><b>Free</b><span class="p">$0</span><span class="note">50 credits once, no card</span><span class="chip acc" style="align-self:flex-start">Current</span></div><div class="plan"><b>Creator</b><span class="p">$29<small class="note"> a month</small></span><span class="note">150 credits a month, 20 Watchlist creators.</span><button type="button" class="btn sm pri" data-plan>Pick Creator</button></div><div class="plan"><b>Founder</b><span class="p">$59<small class="note"> a month</small></span><span class="note">400 credits a month, up to 5 workspaces.</span><button type="button" class="btn sm" data-plan>Pick Founder</button></div><div class="plan"><b>Team</b><span class="p">$149<small class="note"> a month</small></span><span class="note">1,000 credits a month, 15 workspaces, you plus 4 editors.</span><button type="button" class="btn sm" data-plan>Pick Team</button></div></div></div>'+
+    '<div class="card"><h2>Plans</h2><div class="plans p4"><div class="plan cur"><b>Free</b><span class="p">$0</span><span class="note">50 credits once, no card</span><span class="chip acc" style="align-self:flex-start">Current</span></div><div class="plan"><b>Creator</b><span class="p">$29<small class="note"> a month</small></span><span class="note">150 credits a month, 20 Watchlist creators.</span><button type="button" class="btn sm pri" data-plan>Pick Creator</button></div><div class="plan"><b>Pro</b><span class="p">$69<small class="note"> a month</small></span><span class="note">400 credits a month, up to 5 workspaces.</span><button type="button" class="btn sm" data-plan>Pick Pro</button></div><div class="plan"><b>Team</b><span class="p">$179<small class="note"> a month</small></span><span class="note">1,000 credits a month, 15 workspaces, you plus 4 editors.</span><button type="button" class="btn sm" data-plan>Pick Team</button></div></div></div>'+
     '<div class="card"><h2>About you</h2><div class="form"><label>Name<input type="text" value="James Smith"></label><label>Niche<input type="text" value="Personal finance for renters under 30"></label><label class="full">Who you talk to<input type="text" value="People with a first job, a rent bill and no plan"></label><label class="full">How you sound<textarea>Plain, a bit dry, real numbers from my own bank app. No hype.</textarea></label></div></div>';
   R.howto=()=>'<div><h1>How to use</h1><p class="sub">Five steps from blank page to filmed.</p></div><div class="card"><ol class="howto">'+
     ['<b>Watchlist:</b> add the creators in your niche. Their newest videos come in right away.','<b>Search:</b> sort by outlier. A 10x video beat its creator’s normal views ten times over.','<b>Ideas:</b> save a winner. It arrives broken into bricks: format, hooks, CTA, mute test. Qualify it in one click.','<b>Hooks:</b> pick 2 of 6 graded hooks, or one from your ladder.','<b>Scripts:</b> get Script A and Script B. Film both. Keep the winner.'].map(x=>'<li>'+x+'</li>').join('')+'</ol></div>'+
@@ -1108,7 +1219,7 @@ const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
     if(d.go){ show(d.go,true); return; }
     if(d.goto){ show(d.goto,true); return; }
     if(d.themeSet){ S.theme=d.themeSet; root.dataset.theme=d.themeSet==='light'?'light':'dark'; $$('[data-theme-set]').forEach(b=>b.setAttribute('aria-pressed',b===t)); return; }
-    if('ws' in d){ toast('Founder holds up to 5 workspaces, Team up to 15, one per brand.'+CTA); return; }
+    if('ws' in d){ toast('Pro holds up to 5 workspaces, Team up to 15, one per brand.'+CTA); return; }
     if('ver' in d){ toast('v0.17.1: the app reads the first seconds of a video frame by frame and fills the bricks.'); return; }
     if(d.an){ S.anP=d.an; render(); return; }
     if(d.mode){ S.mode=d.mode; render(); return; }
