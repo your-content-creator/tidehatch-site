@@ -16,7 +16,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 
 :root{
@@ -33,7 +33,7 @@ html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:var(--t-md);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+h1,h2,h3{font-family:"Instrument Sans",Inter,sans-serif;font-weight:600;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
 p{text-wrap:pretty}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
@@ -49,7 +49,7 @@ p{text-wrap:pretty}
 /* nav */
 nav.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(7,7,8,.72);border-bottom:1px solid var(--line)}
 nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Space Grotesk";font-weight:700;font-size:20px;letter-spacing:-.02em}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Instrument Sans";font-weight:600;font-size:20px;letter-spacing:-.02em}
 .brand img{width:30px;height:30px}
 .navlinks{display:flex;gap:28px;font-size:var(--t-sm);color:var(--muted)}
 .navlinks a{text-decoration:none;transition:color .15s}.navlinks a:hover{color:var(--ink)}
@@ -68,7 +68,7 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 
 /* hero */
 .hero{padding:96px 0 0;text-align:center}
-.hero h1{font-size:var(--t-h1);font-weight:700;max-width:960px;margin:0 auto 24px}
+.hero h1{font-size:var(--t-h1);font-weight:600;max-width:960px;margin:0 auto 24px}
 .lead{font-size:clamp(17px,2vw,21px);color:#c9c9ce;max-width:640px;margin:0 auto 36px}
 .lead b{color:var(--ink);font-weight:600}
 /* hero platform logos (v5.5 draft, 24 Nov 2026, MJ): real logos inline in the lead, brand-colour glow on hover and keyboard focus, each opens the platform in a new tab */
@@ -90,7 +90,7 @@ nav.top .wrap{display:flex;align-items:center;justify-content:space-between;heig
 section{padding:var(--sec) 0;position:relative}
 .eyebrow{display:inline-block;font-size:var(--t-xs);font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--red);margin-bottom:16px}
 .sh{text-align:center;max-width:720px;margin:0 auto 64px}
-.sh h2{font-size:var(--t-h2);font-weight:700;margin-bottom:16px}
+.sh h2{font-size:var(--t-h2);font-weight:600;margin-bottom:16px}
 .sh p{color:var(--muted);font-size:var(--t-lg)}
 /* About Tidehatch (30 Nov 2026): who runs Tidehatch and its official accounts, for customers and Meta's business check */
 .about-th{max-width:760px;margin:0 auto;border-radius:22px;padding:32px 28px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line)}
@@ -128,7 +128,7 @@ footer .owner a{text-decoration:underline;text-underline-offset:2px}
 .out{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;background:#1d1d23;border:1px solid var(--line);margin-bottom:8px;font-size:13.5px}
 .out img{width:30px;height:42px;border-radius:5px;object-fit:cover;flex:none}
 .out span{flex:1;min-width:0}
-.out b{font-family:"Space Grotesk";color:var(--red);font-size:16px}
+.out b{font-family:"Instrument Sans";color:var(--red);font-size:16px}
 .why{font-size:13.5px;color:var(--muted);padding:9px 0;border-bottom:1px dashed var(--line)}
 .why:last-child{border:0}
 .why b{color:var(--ink);font-weight:600}
@@ -146,7 +146,7 @@ footer .owner a{text-decoration:underline;text-underline-offset:2px}
 .pr .badge{position:absolute;top:-12px;left:28px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--red);color:#fff;padding:5px 10px;border-radius:999px}
 .pr h3{font-size:var(--t-h3)}
 .pr .for{color:var(--muted);font-size:var(--t-sm);margin:6px 0 22px}
-.pr .price{font-family:"Space Grotesk";font-size:46px;font-weight:700;letter-spacing:-.03em;line-height:1;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pr .price{font-family:"Instrument Sans";font-size:46px;font-weight:600;letter-spacing:-.03em;line-height:1;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .pr .price small{font-size:var(--t-sm);color:var(--dim);font-weight:500;font-family:Inter;letter-spacing:0}
 .pr .sub{font-size:13px;color:var(--muted);margin:10px 0 24px}
 .pr ul{list-style:none;display:grid;gap:10px;font-size:var(--t-sm);color:#d6d6d9;margin-bottom:28px;flex:1;align-content:start}
@@ -214,7 +214,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .pimg{position:relative;display:block;width:100%;aspect-ratio:3/4.1;border-radius:14px;overflow:hidden;border:1px solid var(--line2);background:#000}
 .pimg img{width:100%;height:100%;object-fit:cover;object-position:center bottom}
 .zoomtag{position:absolute;right:8px;top:8px;font-size:11px;font-weight:600;color:#fff;background:rgba(0,0,0,.62);border:1px solid var(--line2);padding:3px 8px;border-radius:999px}
-.pc .num{font-family:"Space Grotesk";font-size:clamp(24px,3vw,34px);font-weight:700;letter-spacing:-.02em;line-height:1.05;margin-top:16px}
+.pc .num{font-family:"Instrument Sans";font-size:clamp(24px,3vw,34px);font-weight:600;letter-spacing:-.02em;line-height:1.05;margin-top:16px}
 .pc .num small{font-size:.5em;color:var(--muted);font-weight:600;letter-spacing:0;margin-left:4px}
 .pc .lab{color:var(--muted);font-size:var(--t-sm);margin-top:4px}
 .rawnote{text-align:center;color:var(--dim);font-size:var(--t-sm);margin:24px auto 0;max-width:680px}
@@ -229,7 +229,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 
 /* totals strip */
 .total{display:flex;align-items:center;justify-content:center;gap:14px 22px;flex-wrap:wrap;margin:0 auto 40px;padding:16px 22px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.02);max-width:860px;text-align:center}
-.total b{font-family:"Space Grotesk";font-size:clamp(26px,3.6vw,40px);letter-spacing:-.02em;line-height:1}
+.total b{font-family:"Instrument Sans";font-size:clamp(26px,3.6vw,40px);letter-spacing:-.02em;line-height:1}
 .total span{color:var(--muted);font-size:var(--t-sm);max-width:420px;text-align:left}
 @media(max-width:560px){.total span{text-align:center}}
 
@@ -240,7 +240,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .ast p{font-size:15.5px;color:#d9d9dd}.ast p b{color:#fff}
 .ast.win{border-color:rgba(255,59,47,.55);box-shadow:0 0 0 1px rgba(255,59,47,.25) inset,0 24px 60px -30px rgba(255,59,47,.5)}
 .ast.win .lbl{color:var(--red)}
-.ast .n{display:block;font-family:"Space Grotesk";font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.05;color:#fff;margin-bottom:6px}
+.ast .n{display:block;font-family:"Instrument Sans";font-size:32px;font-weight:600;letter-spacing:-.02em;line-height:1.05;color:#fff;margin-bottom:6px}
 @media(max-width:900px){.story{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.story{grid-template-columns:1fr}}
 .proofcta{text-align:center;margin-top:40px}
@@ -270,11 +270,11 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .hq-bar em{margin-left:auto;font-style:normal;font-size:11.5px;font-weight:600;color:var(--accent-text);background:var(--accent-soft);border:1px solid rgba(255,59,47,.35);padding:3px 10px;border-radius:999px;white-space:nowrap}
 .hq-body{display:grid;grid-template-columns:232px minmax(0,1fr);height:760px}
 .hq-rail{background:var(--sunk);border-right:1px solid var(--line);padding:16px 14px;display:flex;flex-direction:column;gap:16px;overflow:auto;scrollbar-width:thin;min-width:0}
-.hq-brand{display:flex;align-items:center;gap:10px;font:700 20px/1 "Space Grotesk",Inter,sans-serif;letter-spacing:-.3px}
+.hq-brand{display:flex;align-items:center;gap:10px;font:600 20px/1 "Instrument Sans",Inter,sans-serif;letter-spacing:-.3px}
 .hq-brand svg{width:28px;height:28px;flex:none;filter:drop-shadow(0 0 10px rgba(255,59,47,.35))}
 .hq-ws{position:relative;display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;background:var(--panel);cursor:pointer;transition:border-color .15s,box-shadow .15s;width:100%;text-align:left}
 .hq-ws:hover{border-color:var(--accent);box-shadow:var(--glow)}
-.hq-av{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font:700 12px "Space Grotesk",sans-serif;color:#fff;background:linear-gradient(135deg,#ff4a3d,#b8160d);flex:none}
+.hq-av{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font:600 12px "Instrument Sans",sans-serif;color:#fff;background:linear-gradient(135deg,#ff4a3d,#b8160d);flex:none}
 .hq-wst{display:flex;flex-direction:column;min-width:0;line-height:1.25}.hq-wst b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hq-wst span{font-size:11px;color:var(--muted)}
 .hq-ws .ic{margin-left:auto;color:var(--muted)}
 .hq-nav{display:flex;flex-direction:column;gap:2px}
@@ -296,7 +296,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .hq-ver:hover{color:var(--fg);border-color:var(--accent);box-shadow:var(--glow)}
 .hq-view{flex:1;overflow:auto;padding:46px 22px 24px;min-height:0;display:flex;flex-direction:column;gap:16px;outline:none}
 .hq-view>*{flex:none}
-.hq h1{font:700 28px/1.15 "Space Grotesk",Inter,sans-serif;letter-spacing:-.2px;margin:0;display:flex;align-items:center;gap:8px}
+.hq h1{font:600 28px/1.15 "Instrument Sans",Inter,sans-serif;letter-spacing:-.2px;margin:0;display:flex;align-items:center;gap:8px}
 .hq h2{font:700 16px/1.3 Inter,sans-serif;letter-spacing:0;margin:0;display:flex;align-items:center;gap:8px}
 .hq h3{font-size:13px;font-weight:600;margin:0;letter-spacing:0;font-family:Inter,sans-serif}
 .hq .sub{color:var(--muted);margin:2px 0 0;max-width:70ch;font-size:13.5px}
@@ -331,13 +331,13 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .hq .tile{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--sunk);text-align:left;cursor:pointer;min-width:0;transition:border-color .15s,box-shadow .15s}
 .hq .tile:hover{border-color:var(--accent);box-shadow:var(--glow)}
 .hq .tile .k{font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
-.hq .tile .v{font:700 24px/1.1 "Space Grotesk",sans-serif;display:block;margin:4px 0 2px}
+.hq .tile .v{font:600 24px/1.1 "Instrument Sans",sans-serif;display:block;margin:4px 0 2px}
 .hq .tile .d{font-size:11.5px;color:var(--muted);display:block}
 .hq .perf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .hq .pt{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--sunk);display:flex;flex-direction:column;gap:4px;min-width:0}
 .hq .pt .row{flex-wrap:wrap;row-gap:2px}
 .hq .pt b{font-size:13px}
-.hq .pt .big{font:700 22px/1.1 "Space Grotesk",sans-serif}
+.hq .pt .big{font:600 22px/1.1 "Instrument Sans",sans-serif}
 .hq .chg{margin-left:auto;font-size:12px;font-weight:700;white-space:nowrap}
 .hq .chg.up{color:var(--good)}.hq .chg.down{color:var(--bad)}
 .hq .ptile{width:26px;height:26px;border-radius:8px;background:var(--panel);border-color:var(--line);color:var(--fg)}
@@ -355,7 +355,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   linear-gradient(165deg,hsl(var(--h) 45% 20%),#0b0b0d)}
 .hq .th:before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.18);right:-18%;top:22%}
 .hq .th:after{content:"";position:absolute;left:10%;right:10%;bottom:12%;height:3px;border-radius:3px;background:rgba(255,255,255,.35);box-shadow:0 -8px 0 rgba(255,255,255,.18)}
-.hq .th span{position:absolute;left:8%;right:8%;top:30%;font:700 clamp(13px,1.35vw,17px)/1.02 "Space Grotesk",sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.55);text-wrap:balance}
+.hq .th span{position:absolute;left:8%;right:8%;top:30%;font:600 clamp(13px,1.35vw,17px)/1.02 "Instrument Sans",sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.55);text-wrap:balance}
 .hq .th.s span{display:none}
 .hq .th.s:before,.hq .th.s:after{display:none}
 /* analytics chart */
@@ -368,7 +368,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .hq .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .hq .stat{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--sunk);min-width:0}
 .hq .stat .k{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.hq .stat .v{font:700 20px "Space Grotesk",sans-serif;margin-top:2px}
+.hq .stat .v{font:600 20px "Instrument Sans",sans-serif;margin-top:2px}
 .hq .bar2{height:6px;border-radius:6px;background:var(--line);overflow:hidden;margin-top:8px}.hq .bar2 i{display:block;height:100%;background:var(--accent)}
 /* search */
 .hq .filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
@@ -406,7 +406,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .hq .lbar i{display:block;height:100%;border-radius:6px;background:var(--accent)}
 .hq .lrow .m{font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
 .hq .grade{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:start}
-.hq .grade .g{font:700 44px/1 "Space Grotesk",sans-serif;color:var(--accent-text);text-align:center;padding:10px 0;border-radius:10px;background:var(--accent-soft)}
+.hq .grade .g{font:600 44px/1 "Instrument Sans",sans-serif;color:var(--accent-text);text-align:center;padding:10px 0;border-radius:10px;background:var(--accent-soft)}
 .hq .crit{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:12.5px}
 .hq .crit span:before{content:"✓ ";color:var(--good);font-weight:700}
 .hq .crit span.no:before{content:"✕ ";color:var(--bad)}
@@ -441,7 +441,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .hq .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .hq .plan{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--sunk);display:flex;flex-direction:column;gap:6px}
 .hq .plan.cur{border-color:var(--accent);box-shadow:var(--glow)}
-.hq .plan .p{font:700 24px/1 "Space Grotesk",sans-serif}
+.hq .plan .p{font:600 24px/1 "Instrument Sans",sans-serif}
 .hq .form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .hq .form label{display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--muted)}
 .hq .form label.full{grid-column:1/-1}
@@ -458,7 +458,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .hq-modal{position:absolute;inset:0;z-index:20;background:rgba(0,0,0,.6);display:grid;place-items:center;padding:16px}
 .hq-modal[hidden]{display:none}
 .hq-modal .box{width:min(380px,100%);background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-.hq-modal h3{font:700 19px "Space Grotesk",sans-serif;margin-bottom:6px}
+.hq-modal h3{font:600 19px "Instrument Sans",sans-serif;margin-bottom:6px}
 .hq-modal p{font-size:13px;color:var(--muted)}
 .hq-modal .acts{justify-content:flex-end;margin-top:16px}
 .hq-toast{position:absolute;left:0;right:0;bottom:56px;z-index:30;margin:0 auto;width:max-content;max-width:90%;opacity:0;transform:translateY(16px);pointer-events:none;background:#fff;color:#0a0a0a;font-size:13.5px;font-weight:600;padding:11px 16px;border-radius:12px;box-shadow:0 20px 50px -10px rgba(0,0,0,.7);transition:opacity .25s,transform .25s}
@@ -526,7 +526,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 /* connect your own AI */
 .soonpill{display:inline-block;vertical-align:top;margin:-2px 0 0 10px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--amber);border:1px solid rgba(255,184,77,.45);background:rgba(255,184,77,.08);padding:3px 9px;border-radius:999px}
 .mcp-cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:920px;margin:0 auto}
-.mcp-q{grid-column:1/-1;justify-self:center;text-align:center;font-family:"Space Grotesk";font-size:clamp(18px,2.2vw,24px);font-weight:600;background:#1d1d23;border:1px solid var(--line2);border-radius:18px;padding:14px 22px;text-wrap:balance}
+.mcp-q{grid-column:1/-1;justify-self:center;text-align:center;font-family:"Instrument Sans";font-size:clamp(18px,2.2vw,24px);font-weight:600;background:#1d1d23;border:1px solid var(--line2);border-radius:18px;padding:14px 22px;text-wrap:balance}
 .mcp-q span{display:block;font:600 11px/1.4 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
 .mcp-a{border-radius:20px;padding:24px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
 .mcp-a h3{font-size:var(--t-sm);font-family:Inter;font-weight:600;letter-spacing:0;color:var(--muted)}
@@ -597,8 +597,8 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 .ps-vid{display:flex;align-items:center;gap:12px;background:#1d1d23;border:1px solid var(--line2);border-radius:18px;padding:12px 18px;max-width:100%}
 .ps-vid .ptile{flex:none;width:30px;height:30px;border-radius:9px}
 .ps-vid .ptile .pi{width:15px;height:15px}
-.ps-hook{font-family:"Space Grotesk";font-size:clamp(16px,2vw,22px);font-weight:600;text-align:left;text-wrap:balance}
-.ps-vid b{flex:none;color:var(--green);font-family:"Space Grotesk";font-size:18px}
+.ps-hook{font-family:"Instrument Sans";font-size:clamp(16px,2vw,22px);font-weight:600;text-align:left;text-wrap:balance}
+.ps-vid b{flex:none;color:var(--green);font-family:"Instrument Sans";font-size:18px}
 .ps-meta{color:var(--muted);font-size:var(--t-sm);max-width:60ch;text-wrap:balance;margin-bottom:22px}
 .ps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .ps-card{border-radius:20px;padding:22px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);display:flex;flex-direction:column;gap:14px;min-width:0}
@@ -746,7 +746,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
      <button class="step on" role="tab" aria-selected="true" aria-controls="sc0" id="st0"><span class="k">Step 1</span><h3>Pick who to watch</h3><p>Add the creators in your niche to your Watchlist. Tidehatch pulls each one's newest videos the moment you add them, then every morning with the Daily Watchlist feed: 1 creator a day on Free, 5 on Creator, 10 on Pro, 20 on Team.</p><div class="prog"><i></i></div></button>
      <button class="step" role="tab" aria-selected="false" aria-controls="sc1" id="st1"><span class="k">Step 2</span><h3>Spot the outliers</h3><p>Search ranks each video by how far it beat its creator's normal views. Filter for 2x, 5x or 10x. Or search a topic across all creators.</p><div class="prog"><i></i></div></button>
      <button class="step" role="tab" aria-selected="false" aria-controls="sc2" id="st2"><span class="k">Step 3</span><h3>See why it won</h3><p>Hook, format, CTA and a mute test, in plain words. A 4-gate check tells you if the idea fits your audience. Then a research brief finds the source.</p><div class="prog"><i></i></div></button>
-     <button class="step" role="tab" aria-selected="false" aria-controls="sc3" id="st3"><span class="k">Step 4</span><h3>Get two scripts</h3><p>Pick 2 of 6 graded hooks. Get Script A and Script B on the same idea, each checked by a second reviewer. Revisions are free.</p><div class="prog"><i></i></div></button>
+     <button class="step" role="tab" aria-selected="false" aria-controls="sc3" id="st3"><span class="k">Step 4</span><h3>Get two scripts</h3><p>Pick 2 of 6 graded hooks. Get Script A and Script B on the same idea, each checked by a second reviewer. Revisions are free up to your plan's daily limit.</p><div class="prog"><i></i></div></button>
     </div>
    </div>
    <div class="panel rv">
@@ -874,23 +874,23 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
    <h2>Try it free. Pay when it earns its place.</h2>
    <p>Free needs no card. Cancel a paid plan any time in Settings with Manage or cancel plan. It stops at the end of the month you paid for.</p>
   </div>
-  <div class="free-row rv"><div><b>Free</b> <span>50 credits once, no card. Every step on your own niche, about 3 finished scripts.</span></div><a class="btn ghost sm" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-free">Try Tidehatch free</a></div>
+  <div class="free-row rv"><div><b>Free trial</b> <span>50 credits once, no card, up to 30 a day. Every step on your own niche, about 3 finished scripts.</span></div><a class="btn ghost sm" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-free">Try Tidehatch free</a></div>
   <div class="prices four">
    <div class="pr pop rv"><h3>Creator</h3><p class="for">For one creator, one brand.</p>
     <div class="price">$29<small>a month</small></div><div class="sub">150 credits a month<span class="yr">or $290 a year, 2 months free</span></div>
-    <ul><li>Unused credits roll over one month</li><li>Daily Watchlist feed: 5 creators each morning, in turn</li><li>Watchlist of up to 20 creators</li><li>Free script revisions, 10 a day</li></ul>
+    <ul><li>Unused credits roll over one month</li><li>Daily Watchlist feed: up to 5 creators each morning, in turn, 1 credit each</li><li>Watchlist of up to 20 creators</li><li>Free script revisions, 10 a day</li></ul>
     <a class="btn" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-creator">Get started</a></div>
    <div class="pr rv"><h3>Pro</h3><p class="for">For more than one brand.</p>
     <div class="price">$69<small>a month</small></div><div class="sub">400 credits a month<span class="yr">or $690 a year, 2 months free</span></div>
-    <ul><li>Everything in Creator</li><li>Up to 5 workspaces</li><li>Daily Watchlist feed: 10 creators each morning</li><li>Watchlist of up to 50 creators</li><li>Free script revisions, 20 a day</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
+    <ul><li>Everything in Creator</li><li>Up to 5 workspaces</li><li>Daily Watchlist feed: up to 10 creators each morning, 1 credit each</li><li>Watchlist of up to 50 creators</li><li>Free script revisions, 20 a day</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
     <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-pro">Get started</a></div>
    <div class="pr rv"><h3>Team</h3><p class="for">For you and up to 4 editors.</p>
     <div class="price">$179<small>a month</small></div><div class="sub">1,000 credits a month, one shared pool<span class="yr">or $1,790 a year, 2 months free</span></div>
-    <ul><li>Everything in Pro</li><li>Up to 15 workspaces</li><li>5 seats: you plus 4 editors</li><li>Daily Watchlist feed: 20 creators each morning</li><li>Watchlist of up to 60 creators</li><li>Free script revisions, 30 a day</li></ul>
+    <ul><li>Everything in Pro</li><li>Up to 15 workspaces</li><li>5 seats: you plus 4 editors</li><li>Daily Watchlist feed: up to 20 creators each morning, 1 credit each</li><li>Watchlist of up to 60 creators</li><li>Free script revisions, 30 a day</li></ul>
     <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-team">Get started</a></div>
    <div class="pr rv"><h3>Studio</h3><p class="for">For studios and agencies with many clients.</p>
     <div class="price">$349<small>a month</small></div><div class="sub">2,500 credits a month<span class="yr">or $3,490 a year, 2 months free</span></div>
-    <ul><li>Everything in Team</li><li>2.5x the credits of Team</li><li>Up to 30 workspaces</li><li>10 seats: you plus 9 editors</li><li>Daily Watchlist feed: 20 creators each morning</li><li>Watchlist of up to 120 creators</li><li>Free script revisions, 30 a day</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
+    <ul><li>Everything in Team</li><li>2.5x the credits of Team</li><li>Up to 30 workspaces</li><li>10 seats: you plus 9 editors</li><li>Daily Watchlist feed: up to 20 creators each morning, 1 credit each</li><li>Watchlist of up to 120 creators</li><li>Free script revisions, 30 a day</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
     <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-studio">Get started</a></div>
   </div>
   <p class="pnote">Need more? Add 50 credits for $12, or 200 credits for $39, any time. They never expire.</p>
@@ -948,7 +948,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 <footer>
  <div class="wrap">
   <a class="brand" href="#top" style="font-size:17px"><img src="logo.svg" alt="" style="width:24px;height:24px">Tidehatch</a>
-  <span class="links"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/refunds.html">Refunds</a><a href="mailto:contact@mjcreativellc.com">Contact</a></span>
+  <span class="links"><a href="https://help.tidehatch.com" target="_blank" rel="noopener">Help</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/refunds.html">Refunds</a><a href="mailto:contact@mjcreativellc.com">Contact</a></span>
   <span>© 2026 MJ Creative LLC · <a href="https://mjcreativellc.com">mjcreativellc.com</a></span>
   <p class="owner">Tidehatch is a software product developed and operated by <a href="https://mjcreativellc.com/">MJ Creative LLC</a>, a Wyoming-registered limited liability company. Official Instagram: <a href="https://www.instagram.com/tidehatch.app/" target="_blank" rel="noopener">@tidehatch.app</a> · YouTube: <a href="https://www.youtube.com/@tidehatch" target="_blank" rel="noopener">@tidehatch</a></p>
  </div>
@@ -1201,8 +1201,8 @@ const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
     '<div class="card tscroll"><table class="tbl"><thead><tr><th>Creator</th><th>Shorts a week</th><th>Median views</th><th>Best outlier</th><th>Shorts checked</th></tr></thead><tbody>'+
       S.watch.map(w=>'<tr><td><span class="row" style="flex-wrap:nowrap">'+ico('yt')+esc(w.h)+'</span></td><td>'+w.w+'</td><td>'+w.m+'</td><td>'+(w.b&&w.b!=='-'?'<span class="chip acc">'+w.b+'</span>':'-')+'</td><td class="muted">'+w.n+'</td></tr>').join('')+'</tbody></table></div>';
   R.settings=()=>'<div><h1>Settings</h1><p class="sub">Your plan, your credits, and the About you form your scripts follow.</p></div>'+
-    '<div class="card"><div class="row sb"><h2>Credits</h2><span class="chip">Free</span></div><div class="stats" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="stat"><div class="k">Left</div><div class="v">42 of 50</div><div class="bar2"><i style="width:84%"></i></div></div><div class="stat"><div class="k">Used today</div><div class="v">8 of 25</div></div><div class="stat"><div class="k">Scripts written</div><div class="v">3</div></div></div></div>'+
-    '<div class="card"><h2>Plans</h2><div class="plans p4"><div class="plan cur"><b>Free</b><span class="p">$0</span><span class="note">50 credits once, no card</span><span class="chip acc" style="align-self:flex-start">Current</span></div><div class="plan"><b>Creator</b><span class="p">$29<small class="note"> a month</small></span><span class="note">150 credits a month, 20 Watchlist creators.</span><button type="button" class="btn sm pri" data-plan>Pick Creator</button></div><div class="plan"><b>Pro</b><span class="p">$69<small class="note"> a month</small></span><span class="note">400 credits a month, up to 5 workspaces.</span><button type="button" class="btn sm" data-plan>Pick Pro</button></div><div class="plan"><b>Team</b><span class="p">$179<small class="note"> a month</small></span><span class="note">1,000 credits a month, 15 workspaces, you plus 4 editors.</span><button type="button" class="btn sm" data-plan>Pick Team</button></div></div></div>'+
+    '<div class="card"><div class="row sb"><h2>Credits</h2><span class="chip">Free trial</span></div><div class="stats" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="stat"><div class="k">Left</div><div class="v">42 of 50</div><div class="bar2"><i style="width:84%"></i></div></div><div class="stat"><div class="k">Used today</div><div class="v">8 of 30</div></div><div class="stat"><div class="k">Scripts written</div><div class="v">3</div></div></div></div>'+
+    '<div class="card"><h2>Plans</h2><div class="plans p4"><div class="plan cur"><b>Free trial</b><span class="p">$0</span><span class="note">50 credits once, no card</span><span class="chip acc" style="align-self:flex-start">Current</span></div><div class="plan"><b>Creator</b><span class="p">$29<small class="note"> a month</small></span><span class="note">150 credits a month, 20 Watchlist creators.</span><button type="button" class="btn sm pri" data-plan>Pick Creator</button></div><div class="plan"><b>Pro</b><span class="p">$69<small class="note"> a month</small></span><span class="note">400 credits a month, up to 5 workspaces.</span><button type="button" class="btn sm" data-plan>Pick Pro</button></div><div class="plan"><b>Team</b><span class="p">$179<small class="note"> a month</small></span><span class="note">1,000 credits a month, 15 workspaces, you plus 4 editors.</span><button type="button" class="btn sm" data-plan>Pick Team</button></div></div></div>'+
     '<div class="card"><h2>About you</h2><div class="form"><label>Name<input type="text" value="James Smith"></label><label>Niche<input type="text" value="Personal finance for renters under 30"></label><label class="full">Who you talk to<input type="text" value="People with a first job, a rent bill and no plan"></label><label class="full">How you sound<textarea>Plain, a bit dry, real numbers from my own bank app. No hype.</textarea></label></div></div>';
   R.howto=()=>'<div><h1>How to use</h1><p class="sub">Five steps from blank page to filmed.</p></div><div class="card"><ol class="howto">'+
     ['<b>Watchlist:</b> add the creators in your niche. Their newest videos come in right away.','<b>Search:</b> sort by outlier. A 10x video beat its creator’s normal views ten times over.','<b>Ideas:</b> save a winner. It arrives broken into bricks: format, hooks, CTA, mute test. Qualify it in one click.','<b>Hooks:</b> pick 2 of 6 graded hooks, or one from your ladder.','<b>Scripts:</b> get Script A and Script B. Film both. Keep the winner.'].map(x=>'<li>'+x+'</li>').join('')+'</ol></div>'+
@@ -1240,7 +1240,7 @@ const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
     if(d.script){ S.script=d.script; render(); return; }
     if(d.star){ S.stars.has(d.star)?S.stars.delete(d.star):S.stars.add(d.star); render(); return; }
     if('copy' in d){ toast('Copied for filming: the lines, one per card.'); return; }
-    if('revise' in d){ toast('Revisions are free, up to 30 a day: rewrite, change length, translate.'+CTA); return; }
+    if('revise' in d){ toast('Revisions are free up to your plan\'s daily limit (10, 20 or 30 a day), then 1 credit each: rewrite, change length, translate.'+CTA); return; }
     if('addbtn' in d){ const i=$('[data-addc]'); const h=(i.value||'').trim(); if(!h){ i.focus(); return; } S.watch.unshift({h:h.startsWith('@')?h:'@'+h.replace(/^https?:\/\/[^/]+\//,''),w:'-',m:'-',b:'-',n:'checking…'}); render(); toast('Added. In the app, its 25 newest videos arrive within the hour.'); return; }
     if('plan' in d){ toast('Plans are picked in the app, after you try it.'+CTA); return; }
   });
