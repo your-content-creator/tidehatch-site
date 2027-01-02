@@ -124,7 +124,7 @@ footer .owner a{text-decoration:underline;text-underline-offset:2px}
 .scene{position:absolute;inset:0;display:grid;place-items:center;padding:30px;opacity:0;transform:translateY(14px) scale(.98);transition:opacity .45s,transform .45s;pointer-events:none}
 .scene.on{opacity:1;transform:none}
 .scard{width:100%;max-width:420px;border-radius:16px;background:rgba(24,24,30,.94);border:1px solid var(--line2);padding:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
-.scard h5{font-size:13px;font-weight:600;color:var(--muted);margin-bottom:12px}
+.scard .sct{font-size:13px;font-weight:600;color:var(--muted);margin-bottom:12px}
 .out{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;background:#1d1d23;border:1px solid var(--line);margin-bottom:8px;font-size:13.5px}
 .out img{width:30px;height:42px;border-radius:5px;object-fit:cover;flex:none}
 .out span{flex:1;min-width:0}
@@ -394,6 +394,29 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
 #persona .proofcta{margin-top:40px}
 @media(max-width:900px){.ps-setup,.ps-grid,.ps-edge ul{grid-template-columns:1fr}.ps-setup{max-width:560px}.ps-grid{max-width:560px;margin:0 auto}}
 @media(max-width:640px){.ps-edge{padding:20px}.ps-vid{padding:10px 14px}}
+/* tideAgent (2 Jan 2027, MJ): what it does in one look. The loop is an illustration with sample data, made in code (README.md, "The tideAgent loop"). */
+.ta-fig{position:relative;max-width:1080px;margin:0 auto}
+.ta-vid{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid var(--line2);background:#0b0809;box-shadow:0 50px 120px -50px rgba(255,59,47,.45)}
+.ta-vid img,.ta-vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ta-vid video{opacity:0;transition:opacity .3s}
+.ta-vid video.on{opacity:1}
+.ta-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px}
+.ta-bar figcaption{font-size:var(--t-sm);color:var(--dim)}
+.ta-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line2);background:#16161b;color:var(--ink);font:600 14px/1 Inter,sans-serif;cursor:pointer}
+.ta-btn:hover{border-color:rgba(255,59,47,.6)}
+.ta-btn svg{width:14px;height:14px;fill:currentColor}
+.ta-btn[hidden]{display:none}
+.ta-pts{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;max-width:1080px;margin:40px auto 0}
+.ta-pts h3{font-size:var(--t-h3);margin-bottom:8px}
+.ta-pts p{color:var(--muted);text-wrap:pretty}
+.ta-cost{text-align:center;color:var(--muted);font-size:var(--t-sm);margin-top:36px;text-wrap:balance}
+.ta-cost b{color:var(--ink);font-weight:600}
+#tideagent .proofcta{margin-top:24px}
+@media(max-width:760px){.ta-vid{aspect-ratio:3/4}.ta-fig{max-width:480px}.ta-pts{grid-template-columns:1fr;gap:24px;max-width:480px}}
+/* the landing video slot under the headline: nothing shows until a file is set (README.md, "The landing video") */
+.vsl[hidden]{display:none}
+.vsl{max-width:880px;margin:0 auto 36px;border-radius:20px;overflow:hidden;border:1px solid var(--line2);background:#000;box-shadow:0 40px 100px -40px rgba(255,59,47,.5)}
+.vsl video{width:100%;aspect-ratio:16/9;object-fit:contain}
 </style>
 </head>
 <body>
@@ -418,7 +441,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
  <div class="wrap">
   <a class="brand" href="#top"><img src="logo.svg" alt="">Tidehatch</a>
   <div class="navlinks"><a href="#demo">See the app</a><a href="#proof">Proof</a><a href="#how">How it works</a><a href="#persona">Persona</a><a href="#mcp">Connect your AI</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#about">About</a></div>
-  <a class="btn sm" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-nav">Try it free</a>
+  <a class="btn sm" href="https://app.tidehatch.com/" data-trial="nav">Try it free</a>
  </div>
 </nav>
 <main id="main">
@@ -428,7 +451,16 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   <h1>Make viral <span style="white-space:nowrap">short-form</span> videos from <span class="grad">proven ideas.</span></h1>
   <!-- v5.5 (24 Nov 2026, MJ option A): "Hey" lead with the platform logos inline (glow on hover and focus, open the platform in a new tab); CTA "Find my next viral idea". Round 3 (24 Nov 2026, MJ): Facebook added after TikTok; screen readers hear "YouTube, Instagram, TikTok and Facebook links". -->
   <p class="lead"><b>Hey, paste your <span class="plogos"><a class="plogo yt" data-goatcounter-click="v5-logo-youtube" href="https://www.youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 -2 28.57 24" aria-hidden="true" focusable="false"><path fill="#FF0000" d="M27.97 3.12C27.64 1.89 26.68.93 25.45.6 23.22 0 14.29 0 14.29 0S5.35 0 3.12.6C1.89.93.93 1.89.6 3.12 0 5.35 0 10 0 10s0 4.65.6 6.88c.33 1.23 1.29 2.19 2.52 2.52C5.35 20 14.29 20 14.29 20s8.93 0 11.16-.6c1.23-.33 2.19-1.29 2.52-2.52.6-2.23.6-6.88.6-6.88s0-4.65-.6-6.88z"/><path fill="#fff" d="M11.43 14.29 18.85 10l-7.42-4.29z"/></svg></a><span class="vh">,</span> <a class="plogo ig" data-goatcounter-click="v5-logo-instagram" href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><radialGradient id="plogo-ig-g" cx="7.9" cy="23.6" r="26" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fdf497"/><stop offset=".05" stop-color="#fdf497"/><stop offset=".45" stop-color="#fd5949"/><stop offset=".6" stop-color="#d6249f"/><stop offset=".9" stop-color="#285aeb"/></radialGradient></defs><path fill="url(#plogo-ig-g)" d="M7.5 1.8h9a5.7 5.7 0 0 1 5.7 5.7v9a5.7 5.7 0 0 1-5.7 5.7h-9a5.7 5.7 0 0 1-5.7-5.7v-9a5.7 5.7 0 0 1 5.7-5.7zm0 2a3.7 3.7 0 0 0-3.7 3.7v9a3.7 3.7 0 0 0 3.7 3.7h9a3.7 3.7 0 0 0 3.7-3.7v-9a3.7 3.7 0 0 0-3.7-3.7zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 2a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4zm5.6-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg></a><span class="vh">,</span> <a class="plogo tt" data-goatcounter-click="v5-logo-tiktok" href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="-1.5 -1.5 27 27" aria-hidden="true" focusable="false"><use href="#p-tt" width="24" height="24" fill="#25F4EE" transform="translate(-.8 -.8)"/><use href="#p-tt" width="24" height="24" fill="#FE2C55" transform="translate(.8 .8)"/><use href="#p-tt" width="24" height="24" fill="#fff"/></svg></a><span class="vh"> and</span> <a class="plogo fb" data-goatcounter-click="v5-logo-facebook" href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12.07" r="11.4" fill="#fff"/><use href="#p-fb" width="24" height="24" fill="#0866FF"/></svg></a></span> links. That&rsquo;s 3&nbsp;seconds of your time.</b> Tidehatch uses your own winners and rewrites, finds the outlier videos in your niche right now and shows you <b>exactly why they won</b>. Then it turns the best one into <b>two scripts in your own&nbsp;voice</b>.</p>
-  <a class="btn big" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-hero">Find my next viral idea</a>
+  <!-- THE LANDING VIDEO: put the file name in data-mp4 (and data-poster) below and the player shows. Empty = nothing shows. Steps in README.md. -->
+  <div class="vsl" id="vsl" hidden data-mp4="" data-poster="" data-captions="" data-title="What Tidehatch does"></div>
+  <script>
+  (function(){ const b=document.getElementById('vsl'), d=b.dataset; if(!d.mp4) return;
+    const v=document.createElement('video'); v.controls=true; v.playsInline=true; v.preload=d.poster?'none':'metadata'; v.setAttribute('aria-label',d.title);
+    if(d.poster) v.poster=d.poster; v.src=d.mp4;
+    if(d.captions){ const t=document.createElement('track'); t.kind='captions'; t.srclang='en'; t.label='English'; t.default=true; t.src=d.captions; v.append(t); }
+    b.append(v); b.hidden=false; })();
+  </script>
+  <a class="btn big" href="https://app.tidehatch.com/" data-trial="hero">Find my next viral idea</a>
   <p class="risk"><b>No card.</b> Try it on your own niche first. Nothing to cancel.</p>
   <p class="lawline">By signing up you agree to the <a href="/terms.html">Terms</a> and <a href="/privacy.html">Privacy Policy</a>.</p>
  </div>
@@ -437,7 +469,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
    <div class="hq-bar"><i></i><i></i><i></i><span>app.tidehatch.com</span><em>Sample data</em></div>
    <iframe class="hq-app" src="demo/index.html" title="Tidehatch app with sample data" loading="lazy" referrerpolicy="no-referrer"></iframe>
   </div>
-  <p class="demohead"><b>This is the app.</b> Click any tab to see each part. Nothing here costs credits.</p>
+  <p class="demohead"><b>This is the app.</b> Take the 3-step tour, or explore everything. Nothing here costs credits.</p>
   <p class="demosrc">These are the real app screens, filled with sample data. The workspace, creators, videos, numbers, hooks, scripts and sources are made up, and any likeness to a real account is chance. The pictures in Collections are stills from public videos; their creators don&rsquo;t endorse Tidehatch. Nothing is saved.</p>
  </div>
 
@@ -452,7 +484,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
   <div class="total rv"><b>2M+ views</b><span>from five posts on YouTube, TikTok, Instagram, Facebook and X. Plus 56,451 impressions on LinkedIn.</span></div>
   <div class="wall"><button type="button" class="pc rv" data-img="media/v5/facebook.jpg" aria-label="Facebook: 1.2M views. Open the screenshot"><span class="ph"><span class="ptile sm fb"><svg class="pi" aria-hidden="true"><use href="#p-fb"/></svg></span>Facebook</span><span class="pimg"><img src="media/v5/facebook.jpg" alt="Facebook reel showing 1.2M views. Faces and names blurred." loading="lazy" decoding="async" width="518" height="900"><span class="zoomtag">Tap to enlarge</span></span><span class="num">1.2M<small>views</small></span><span class="lab">One reel</span></button><button type="button" class="pc rv" data-img="media/v5/x.jpg" aria-label="X: 457K views. Open the screenshot"><span class="ph"><span class="ptile sm x"><svg class="pi" aria-hidden="true"><use href="#p-x"/></svg></span>X</span><span class="pimg"><img src="media/v5/x.jpg" alt="X post showing 457K views. Name, handle and post text blurred." loading="lazy" decoding="async" width="680" height="900"><span class="zoomtag">Tap to enlarge</span></span><span class="num">457K<small>views</small></span><span class="lab">One post</span></button><button type="button" class="pc rv" data-img="media/v5/instagram.jpg" aria-label="Instagram: 281K views. Open the screenshot"><span class="ph"><span class="ptile sm ig"><svg class="pi" aria-hidden="true"><use href="#p-ig"/></svg></span>Instagram</span><span class="pimg"><img src="media/v5/instagram.jpg" alt="Instagram reel showing 281K views and a 100x outlier badge. Face blurred." loading="lazy" decoding="async" width="581" height="900"><span class="zoomtag">Tap to enlarge</span></span><span class="num">281K<small>views</small></span><span class="lab">Over 100x his usual</span></button><button type="button" class="pc rv" data-img="media/v5/shorts.jpg" aria-label="YouTube: 78K views. Open the screenshot"><span class="ph"><span class="ptile sm yt"><svg class="pi" aria-hidden="true"><use href="#p-yt"/></svg></span>YouTube</span><span class="pimg"><img src="media/v5/shorts.jpg" alt="YouTube Short showing 78K views and a 100x outlier badge. Face and title blurred." loading="lazy" decoding="async" width="456" height="900"><span class="zoomtag">Tap to enlarge</span></span><span class="num">78K<small>views</small></span><span class="lab">Over 100x his usual</span></button><button type="button" class="pc rv" data-img="media/v5/tiktok.jpg" aria-label="TikTok: 24.3K views. Open the screenshot"><span class="ph"><span class="ptile sm tt"><svg class="pi" aria-hidden="true"><use href="#p-tt"/></svg></span>TikTok</span><span class="pimg"><img src="media/v5/tiktok.jpg" alt="TikTok video showing 24.3K views. Face blurred." loading="lazy" decoding="async" width="680" height="900"><span class="zoomtag">Tap to enlarge</span></span><span class="num">24.3K<small>views</small></span><span class="lab">One short</span></button><button type="button" class="pc rv" data-img="media/v5/linkedin.jpg" aria-label="LinkedIn: 56,451 impressions. Open the screenshot"><span class="ph"><span class="ptile sm li"><svg class="pi" aria-hidden="true"><use href="#p-li"/></svg></span>LinkedIn</span><span class="pimg"><img src="media/v5/linkedin.jpg" alt="LinkedIn video post with 161 reactions and 34 reposts. Name, photo and face blurred." loading="lazy" decoding="async" width="573" height="900"><span class="zoomtag">Tap to enlarge</span></span><span class="num">56,451<small>impressions</small></span><span class="lab">161 reactions, 34 reposts</span></button></div>
   <p class="rawnote">Raw screenshots from one client&rsquo;s own accounts. I blurred faces, names and handles. The numbers are untouched.<br>These are his best results from my agency work, made with the method behind Tidehatch. Most videos get far less, and Tidehatch can&rsquo;t promise any number.</p>
-  <div class="proofcta rv"><p>Run the same method on your own niche.</p><a class="btn big" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-proof">Find my next viral idea</a></div>
+  <div class="proofcta rv"><p>Run the same method on your own niche.</p><a class="btn big" href="https://app.tidehatch.com/" data-trial="proof">Find my next viral idea</a></div>
  </div>
 </section>
 <div class="lb" hidden role="dialog" aria-modal="true" aria-label="Screenshot, enlarged"><button type="button" class="lbx" aria-label="Close">×</button><div class="lbin"></div></div>
@@ -470,25 +502,25 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
     </div>
    </div>
    <div class="panel rv">
-    <div class="scene on" id="sc0" role="tabpanel" aria-labelledby="st0"><div class="scard"><h5>Watchlist</h5>
+    <div class="scene on" id="sc0" role="tabpanel" aria-labelledby="st0"><div class="scard"><p class="sct">Watchlist</p>
      <div class="out"><img src="media/v5/demo/tXAsswML9oc.webp" alt="" loading="lazy" width="30" height="42"><span><span class="ptile xs yt"><svg class="pi" aria-hidden="true"><use href="#p-yt"/></svg></span> @RachelCruze</span><span class="chip good">Watching</span></div>
      <div class="out"><img src="media/v5/demo/OQYlaC_zxwU.webp" alt="" loading="lazy" width="30" height="42"><span><span class="ptile xs yt"><svg class="pi" aria-hidden="true"><use href="#p-yt"/></svg></span> @Ashmfox</span><span class="chip good">Watching</span></div>
      <div class="out"><span>Pulled this morning</span><span class="chip">25 videos</span></div>
      <div class="out"><span class="dim">1 of 3 free slots open</span><span class="chip warn">Add a creator</span></div>
     </div></div>
-    <div class="scene" id="sc1" role="tabpanel" aria-labelledby="st1"><div class="scard"><h5>Outliers in your feed</h5>
+    <div class="scene" id="sc1" role="tabpanel" aria-labelledby="st1"><div class="scard"><p class="sct">Outliers in your feed</p>
      <div class="out"><img src="media/v5/demo/XKVmNot5ap8.webp" alt="" loading="lazy" width="30" height="42"><span>Her Husband Said He&rsquo;d Loan Her Money For Groceries</span><b>9.3x</b></div>
      <div class="out"><img src="media/v5/demo/yhKCP-UHvqQ.webp" alt="" loading="lazy" width="30" height="42"><span>How to Make $4,000/Month in Passive Income With This REIT Stock</span><b>4.5x</b></div>
      <div class="out"><img src="media/v5/demo/yVeY8b3UfYU.webp" alt="" loading="lazy" width="30" height="42"><span>My Boyfriend Has No Ambition</span><b>3.7x</b></div>
     </div></div>
-    <div class="scene" id="sc2" role="tabpanel" aria-labelledby="st2"><div class="scard"><h5>Why it won</h5>
+    <div class="scene" id="sc2" role="tabpanel" aria-labelledby="st2"><div class="scard"><p class="sct">Why it won</p>
      <div class="out"><img src="media/v5/demo/60SZ4eAWQPA.webp" alt="" loading="lazy" width="30" height="42"><span>@RachelCruze · 174K views</span><b>3.6x</b></div>
      <div class="why"><b>Text hook:</b> 3 things I would NEVER do if I was trying to build wealth</div>
      <div class="why"><b>Visual hook:</b> her in sunglasses, mid-sentence, in the driver&rsquo;s seat</div>
      <div class="why"><b>Format:</b> talking head in the car, numbered list</div>
      <div class="why"><b>Topic check:</b> 4 of 4 gates pass</div>
     </div></div>
-    <div class="scene" id="sc3" role="tabpanel" aria-labelledby="st3"><div class="scard"><h5>Script A · 64 words · 27 s</h5>
+    <div class="scene" id="sc3" role="tabpanel" aria-labelledby="st3"><div class="scard"><p class="sct">Script A · 64 words · 27 s</p>
      <p class="hl">"3 things I&rsquo;d never do on my first salary."</p>
      <div class="sk" style="width:90%"></div><div class="sk"></div><div class="sk" style="width:60%"></div>
      <div class="out" style="margin-top:12px;justify-content:center;gap:6px"><span class="ptile xs yt"><svg class="pi" aria-hidden="true"><use href="#p-yt"/></svg></span><span class="ptile xs tt"><svg class="pi" aria-hidden="true"><use href="#p-tt"/></svg></span><span class="ptile xs ig"><svg class="pi" aria-hidden="true"><use href="#p-ig"/></svg></span><span class="ptile xs fb"><svg class="pi" aria-hidden="true"><use href="#p-fb"/></svg></span></div>
@@ -497,6 +529,29 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
    </div>
   </div>
   <p class="demosrc" style="margin-top:22px;text-align:center">Real public YouTube Shorts, numbers as of 23 Nov 2026. These creators don&rsquo;t use or endorse Tidehatch.</p>
+ </div>
+</section>
+<section id="tideagent" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv">
+   <span class="eyebrow" style="text-transform:none;letter-spacing:.06em;font-size:14px">tideAgent</span>
+   <h2>Not sure what to film? <span class="red">Just ask.</span></h2>
+   <p>Ask in plain words. tideAgent answers from your own data: your saved ideas, your numbers and the creators you&nbsp;follow.</p>
+  </div>
+  <figure class="ta-fig rv" aria-labelledby="ta-cap">
+   <div class="ta-vid">
+    <picture><source media="(max-width:760px)" srcset="media/tideagent/loop-tall.jpg" width="864" height="1152"><img src="media/tideagent/loop-wide.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="tideAgent is asked &ldquo;What should I film this week?&rdquo; It answers &ldquo;Film 7 nights without your phone&rdquo; with 3 reasons, taken from a video, the numbers, a creator followed and a saved idea."></picture>
+    <video id="ta-loop" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video>
+   </div>
+   <div class="ta-bar"><figcaption id="ta-cap">Animated example with sample data. No sound.</figcaption><button type="button" class="ta-btn" id="ta-btn" hidden></button></div>
+  </figure>
+  <ul class="ta-pts rv">
+   <li><h3>It looks at your data first</h3><p>Your videos, your saved ideas, the creators you follow. The answer names the ones it used, with their numbers.</p></li>
+   <li><h3>You can keep asking</h3><p>Ask why. Ask for a first line. Ask for another angle. It follows on from what you just asked.</p></li>
+   <li><h3>Keep the good ones</h3><p>Turn an answer into a saved idea, so it&rsquo;s there when you&rsquo;re ready to make the script.</p></li>
+  </ul>
+  <p class="ta-cost"><b>Each message costs 1 credit.</b> If no answer comes back, it costs nothing. On every plan, Free included.</p>
+  <div class="proofcta rv"><a class="btn big" href="https://app.tidehatch.com/" data-trial="tideagent">Ask about my videos</a></div>
  </div>
 </section>
 <!-- Persona section (9 Dec 2026, MJ approved "2d"): fast setup. Only claims what the app does today: links and PDFs (persona build), your AI fills it through MCP (build_persona, update_persona), rewrites become anchors the Script Check scores against, own winners feed the strategy. No voice notes (not in the app). -->
@@ -552,7 +607,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
     <li><b>It uses your own winners and rewrites.</b>Rewrite a script your way and Tidehatch checks the next ones against it. Your posts that beat your normal shape your strategy.</li>
    </ul>
   </div>
-  <div class="proofcta rv"><p>Set up your persona, then get your first two scripts.</p><a class="btn big" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-persona">Build my persona</a></div>
+  <div class="proofcta rv"><p>Set up your persona, then get your first two scripts.</p><a class="btn big" href="https://app.tidehatch.com/" data-trial="persona">Build my persona</a></div>
  </div>
 </section>
 <section id="mcp">
@@ -595,29 +650,29 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
    <h2>Try it free. Pay when it earns its place.</h2>
    <p>Free needs no card. Every paid plan has a <a href="/refunds.html">7-day money-back guarantee</a> on your first payment. Cancel any time in Settings with Manage or cancel plan. It stops at the end of the month you paid for.</p>
   </div>
-  <div class="free-row rv"><div><b>Free trial</b> <span>50 credits once, no card, up to 30 a day. Every step on your own niche, about 3 finished scripts.</span></div><a class="btn ghost sm" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-free">Try Tidehatch free</a></div>
+  <div class="free-row rv"><div><b>Free trial</b> <span>50 credits once, no card, up to 30 a day. Every step on your own niche, about 3 finished scripts.</span></div><a class="btn ghost sm" href="https://app.tidehatch.com/" data-trial="price-free">Try Tidehatch free</a></div>
   <div class="prices four">
    <div class="pr pop rv"><h3>Creator</h3><p class="for">For one creator, one brand.</p>
     <div class="price">$29<small>a month</small></div><div class="sub">150 credits a month<span class="yr">or $290 a year, 2 months free</span></div>
     <ul><li>Unused credits roll over one month</li><li>Daily Watchlist feed: up to 5 creators each morning, in turn, 1 credit each</li><li>Watchlist of up to 20 creators</li><li>Free script revisions, 10 a day</li></ul>
-    <a class="btn" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-creator">Get started</a></div>
+    <a class="btn" href="https://app.tidehatch.com/" data-trial="price-creator">Get started</a></div>
    <div class="pr rv"><h3>Pro</h3><p class="for">For more than one brand.</p>
     <div class="price">$69<small>a month</small></div><div class="sub">400 credits a month<span class="yr">or $690 a year, 2 months free</span></div>
     <ul><li>Everything in Creator</li><li>Up to 5 workspaces</li><li>Daily Watchlist feed: up to 10 creators each morning, 1 credit each</li><li>Watchlist of up to 50 creators</li><li>Free script revisions, 20 a day</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
-    <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-pro">Get started</a></div>
+    <a class="btn ghost" href="https://app.tidehatch.com/" data-trial="price-pro">Get started</a></div>
    <div class="pr rv"><h3>Team</h3><p class="for">For you and up to 4 editors.</p>
     <div class="price">$179<small>a month</small></div><div class="sub">1,000 credits a month, one shared pool<span class="yr">or $1,790 a year, 2 months free</span></div>
     <ul><li>Everything in Pro</li><li>Up to 15 workspaces</li><li>5 seats: you plus 4 editors</li><li>Daily Watchlist feed: up to 20 creators each morning, 1 credit each</li><li>Watchlist of up to 60 creators</li><li>Free script revisions, 30 a day</li></ul>
-    <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-team">Get started</a></div>
+    <a class="btn ghost" href="https://app.tidehatch.com/" data-trial="price-team">Get started</a></div>
    <div class="pr rv"><h3>Studio</h3><p class="for">For studios and agencies with many clients.</p>
     <div class="price">$349<small>a month</small></div><div class="sub">2,500 credits a month<span class="yr">or $3,490 a year, 2 months free</span></div>
     <ul><li>Everything in Team</li><li>2.5x the credits of Team</li><li>Up to 30 workspaces</li><li>10 seats: you plus 9 editors</li><li>Daily Watchlist feed: up to 20 creators each morning, 1 credit each</li><li>Watchlist of up to 120 creators</li><li>Free script revisions, 30 a day</li><li><a href="#mcp">Use Tidehatch from Claude, ChatGPT or any MCP assistant</a></li></ul>
-    <a class="btn ghost" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-price-studio">Get started</a></div>
+    <a class="btn ghost" href="https://app.tidehatch.com/" data-trial="price-studio">Get started</a></div>
   </div>
   <p class="pnote">Need more? Add 50 credits for $12, or 200 credits for $39, any time. They never expire.</p>
   <p class="pnote small">Pay yearly and get 2 months free. Free script revisions each day: 10 on Creator, 20 on Pro, 30 on Team and Studio. After that, a revision is 1 credit.</p>
   <p class="pnote small">Prices are in US dollars, plus VAT or sales tax where it applies.</p>
-  <p class="pnote small">A credit pays for one step: qualify 1, watch a video 2, Script A 3, research brief 10. Credits are only taken when a step works. Coming-soon items are planned, not promised.</p>
+  <p class="pnote small">A credit pays for one step: qualify 1, a message to tideAgent 1, watch a video 2, Script A 3, research brief 10. Credits are only taken when a step works. Coming-soon items are planned, not promised.</p>
  </div>
 </section>
 
@@ -662,7 +717,7 @@ footer .links{display:flex;gap:18px;flex-wrap:wrap}
  <div class="wrap rv">
   <h2>Stop guessing what to film. <span class="grad">Start with what already won.</span></h2>
   <p class="sub">No card. Try it on your own niche first. Nothing to cancel.</p>
-  <a class="btn big" href="https://app.tidehatch.com/" data-goatcounter-click="v5-cta-final">Find my next viral idea</a>
+  <a class="btn big" href="https://app.tidehatch.com/" data-trial="final">Find my next viral idea</a>
  </div>
 </div>
 </main>
@@ -713,6 +768,47 @@ const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
     cp.textContent=ok?'Copied':'Could not copy'; b.classList.toggle('done',ok); if(live) live.textContent=ok?'Copied: '+q+'. Paste it into your AI.':'';
     clearTimeout(b._t); b._t=setTimeout(()=>{ cp.textContent='Copy'; b.classList.remove('done'); },2200);
   }));
+})();
+</script>
+<script>
+/* Counting (2 Jan 2027): GoatCounter events, no cookies, no personal data. Names and meaning: README.md, "What we count".
+   A blocked or slow counter never holds up a click: nothing here stops the click, and every failure is swallowed. */
+const thCount=(function(){
+  const seen=new Set(); let wait=[];
+  function send(name){ try{ const g=window.goatcounter; if(g&&g.count){ g.count({path:name,title:name,event:true}); return true; } }catch(e){ return true; } return false; }
+  addEventListener('load',()=>{ const w=wait; wait=null; w.forEach(send); });
+  return function(name,every){ if(!every){ if(seen.has(name)) return; seen.add(name); } if(!send(name)&&wait) wait.push(name); };
+})();
+(function(){
+  /* trial clicks: every one counts, with its place on the page */
+  const hit=e=>{ if(e.type==='auxclick'&&e.button!==1) return; const a=e.target.closest&&e.target.closest('[data-trial]'); if(a) thCount('trial-click-'+a.dataset.trial,true); };
+  addEventListener('click',hit); addEventListener('auxclick',hit);
+  /* the landing video */
+  const v=document.querySelector('#vsl video'); if(v) v.addEventListener('play',()=>thCount('video-play'));
+  /* the demo: on screen for 1 second, then the steps it reports itself (contract: docs/landing-demo.md in the app repo) */
+  const f=document.querySelector('.hq-app'); if(!f) return;
+  if('IntersectionObserver' in window){ let t; const io=new IntersectionObserver(es=>{ clearTimeout(t); if(es[es.length-1].isIntersecting) t=setTimeout(()=>{ io.disconnect(); thCount('demo-open'); },1000); },{threshold:.5}); io.observe(f); }
+  const STEPS=['demo-start','demo-why','demo-script','demo-trial','demo-explore'];
+  addEventListener('message',e=>{ const d=e.data;
+    if(e.origin!=='https://tidehatch.com'||e.source!==f.contentWindow||!d||d.source!=='tidehatch-demo'||!STEPS.includes(d.event)) return;
+    thCount(d.event); });
+})();
+(function(){
+  /* the tideAgent loop: loads and plays only near the screen; reduced motion or data saver keeps the picture until Play is pressed */
+  const v=document.getElementById('ta-loop'), b=document.getElementById('ta-btn'); if(!v||!b||!v.play) return;
+  const tall=matchMedia('(max-width:760px)'), still=matchMedia('(prefers-reduced-motion: reduce)');
+  const I={play:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z"/></svg>Play',pause:'<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 1.5h3v11h-3zM8.5 1.5h3v11h-3z"/></svg>Pause'};
+  let want=!still.matches&&!(navigator.connection&&navigator.connection.saveData), near=false, loaded='';
+  function label(){ b.innerHTML=want?I.pause:I.play; b.setAttribute('aria-label',(want?'Pause':'Play')+' the animation'); }
+  function load(){ const n=tall.matches?'tall':'wide'; if(loaded===n) return; loaded=n; v.classList.remove('on');
+    v.innerHTML='<source src="media/tideagent/loop-'+n+'.webm" type="video/webm"><source src="media/tideagent/loop-'+n+'.mp4" type="video/mp4">'; v.load(); }
+  function sync(){ if(want&&near){ load(); const p=v.play(); if(p) p.catch(e=>{ if(e.name==='NotAllowedError'){ want=false; label(); } }); } else v.pause(); }
+  v.addEventListener('playing',()=>v.classList.add('on'));
+  b.addEventListener('click',()=>{ want=!want; if(want) thCount('tideagent-video-play'); near=near||want; label(); sync(); });
+  still.addEventListener('change',()=>{ if(still.matches){ want=false; v.classList.remove('on'); label(); sync(); } });
+  tall.addEventListener('change',()=>{ if(loaded) sync(); });
+  if('IntersectionObserver' in window) new IntersectionObserver(es=>{ near=es[es.length-1].isIntersecting; sync(); },{rootMargin:'150px 0px'}).observe(v.parentNode); else { want=false; }
+  label(); b.hidden=false;
 })();
 </script>
 <script>window.goatcounter = {path: function(p) { return location.host + p }}</script>
