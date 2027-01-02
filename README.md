@@ -30,10 +30,10 @@ GoatCounter, no cookies, no personal data. Each name counts once per page view, 
 
 | Event | When |
 |---|---|
-| `trial-click-<place>` | a button to the app is clicked. Places: nav, hero, proof, tideagent, persona, price-free, price-creator, price-pro, price-team, price-studio, final |
+| `v5-cta-<place>` (same names since 23 Nov 2026, do not rename) | a button to the app is clicked. Places: nav, hero, proof, tideagent, persona, price-free, price-creator, price-pro, price-team, price-studio, final |
 | `video-play` | the landing video starts |
 | `tideagent-video-play` | a person presses Play on the tideAgent loop (never when it starts by itself) |
 | `demo-open` | at least half of the demo frame is on screen for 1 second |
 | `demo-start`, `demo-why`, `demo-script`, `demo-trial`, `demo-explore` | the demo frame reports that step (contract: `docs/landing-demo.md` in the app repo) |
 
-Until 2 Jan 2027 the trial buttons were called `v5-cta-<place>` (same places). Testing: GoatCounter skips localhost by itself. On the live site, open `https://tidehatch.com/#toggle-goatcounter` once in your own browser to leave your visits out.
+Testing: GoatCounter skips localhost by itself. On the live site, open `https://tidehatch.com/#toggle-goatcounter` once in your own browser to leave your visits out.

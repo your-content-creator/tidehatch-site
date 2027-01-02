@@ -781,7 +781,7 @@ const thCount=(function(){
 })();
 (function(){
   /* trial clicks: every one counts, with its place on the page */
-  const hit=e=>{ if(e.type==='auxclick'&&e.button!==1) return; const a=e.target.closest&&e.target.closest('[data-trial]'); if(a) thCount('trial-click-'+a.dataset.trial,true); };
+  const hit=e=>{ if(e.type==='auxclick'&&e.button!==1) return; const a=e.target.closest&&e.target.closest('[data-trial]'); if(a) thCount('v5-cta-'+a.dataset.trial,true); };
   addEventListener('click',hit); addEventListener('auxclick',hit);
   /* the landing video */
   const v=document.querySelector('#vsl video'); if(v) v.addEventListener('play',()=>thCount('video-play'));
